@@ -1,0 +1,78 @@
+/* Global scroll behavior */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+body::-webkit-scrollbar { display: none; }
+body { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Container with spacing for fixed nav/footer */
+.container {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  color: #333;
+}
+
+.about { margin-bottom: 3rem; }
+.about h2, .steps h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+.about p, .card ul { line-height: 1.6; color: #4b5563; }
+
+/* Cards layout */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch; /* makes cards equal height */
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+}
+
+.card h3 { font-size: 1.2rem; margin-bottom: 1rem; color: #374151; }
+.card li { margin-bottom: 0.5rem; }
+
+/* Ensure list fills space so button aligns bottom */
+.card ul {
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+/* Upload Button */
+.upload-btn {
+  margin-top: auto; /* pushes button to bottom */
+  padding: 0.7rem 1.2rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+  text-align: center;
+}
+
+.upload-btn:hover { 
+  background: #1e40af;
+  transform: translateY(-2px); /* subtle hover lift */
+}
+
+/* Responsive - stack cards on small screens */
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

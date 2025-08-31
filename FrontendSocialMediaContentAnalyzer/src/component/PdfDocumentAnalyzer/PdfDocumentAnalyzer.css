@@ -1,0 +1,10 @@
+/* PdfDocumentAnalyzer.css */
+
+.analyzer-container {
+  display: flex;
+  width: 100%;
+  height: 100%; /* full viewport height */
+  gap: 1rem;
+  box-sizing: border-box;
+  padding: 1rem;
+}

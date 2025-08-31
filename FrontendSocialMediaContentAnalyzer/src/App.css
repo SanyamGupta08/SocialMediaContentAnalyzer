@@ -1,0 +1,11 @@
+.app-layout {
+  display: grid;
+  grid-template-rows: auto 1fr auto; /* Nav = auto, Main = stretch, Footer = auto */
+  height: 100vh; /* Full viewport height */
+  width: 100vw;  /* Full viewport width */
+}
+
+.app-main {
+  overflow-y: auto; /* scrollable if content is tall */
+  padding: 1rem;
+}
